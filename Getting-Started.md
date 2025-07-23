@@ -16,23 +16,24 @@ Follow these steps to set up and run the IoT Interface locally.
 ```bash
 git clone https://github.com/your-username/iot-interface.git
 cd iot-interface
+```
+
 2️⃣ Backend setup (PHP)
 Go to /backend
 
 Configure your .env file:
 
-ini
-Copy
-Edit
+```.env
 MONGO_URI=mongodb://localhost:27017
 MQTT_BROKER=192.168.1.12
 SECRET_KEY=your_secret_key
+```
+
 Start PHP server:
 
-bash
-Copy
-Edit
+```bash
 php -S 0.0.0.0:8080 -t public
+```
 3️⃣ Frontend setup (React)
 bash
 Copy
