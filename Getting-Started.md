@@ -34,25 +34,26 @@ Start PHP server:
 ```bash
 php -S 0.0.0.0:8080 -t public
 ```
+
 3️⃣ Frontend setup (React)
-bash
-Copy
-Edit
+
+```bash
 cd frontend
 npm install
 npm run dev
+```
 
-4️⃣ MQTT Broker
+MQTT Broker
 Start Mosquitto:
+```bash
 mosquitto -v
-5️⃣ Flash Pico W Firmware
+```
+Flash Pico W Firmware
 Use Thonny to flash pico/main.py.
 
 📡 Connecting Your First Device
-Scan QR to share WiFi
-
-Device registers to backend
-
-Control via dashboard
+1. Scan QR to share WiFi
+2. Device registers to backend
+3. Control via dashboard
 
 
