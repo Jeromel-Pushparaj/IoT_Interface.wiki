@@ -27,9 +27,15 @@ IoT_Interface/
 |   └── ... # Other MongoDB files 
 │ 
 ├── mqtt-broker/ # RabitMq MQTT broker config and data 
-|     ├── mosquitto.conf # MQTT broker configuration 
 │     └── ... # Other MQTT broker files 
-│ 
+|
+├── mqtt-subscriber/ # Micro-Service responsible for storing a Mqtt messages going between device and front-end
+│     ├── mqtt_subscriber.py # mqtt_subscriber is resonponsible for the storin things files 
+│     └── ... # Other Micro Serverice files 
+|     
+|
+├── rabbitmq/ #it's for rabbitmq docker volume
+|
 ├── docker-compose.yml # Docker Compose orchestration file 
 ├── README.md # Project overview and setup instructions 
 └── .env # Environment variables (if used)
