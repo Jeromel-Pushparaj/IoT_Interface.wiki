@@ -1,5 +1,6 @@
 
-# IoT Interface Platform - Folder StructureBelow is a clear overview of the main folders and files in this project:
+# IoT Interface Platform - Folder StructureBelow is a clear overview of the main folders and files in this project:
+
 ```txt
 IoT_Interface/ 
 │ 
