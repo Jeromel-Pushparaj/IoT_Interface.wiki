@@ -4,18 +4,6 @@
 
 - [Docker](https://www.docker.com/get-started)
 - [Docker Compose](https://docs.docker.com/compose/)
-
-
-- **User Authentication** (JWT-based)
-- **Device Registration & Management**
-- **Device Ownership** (per-user)
-- **Device Status Update via MQTT**
-- **REST API** for user and device operations
-- **MongoDB** for persistent storage
-- **MQTT Broker** (RabitMq) for device communication
-- **Mongo Express** for database management UI
-- **Docker Compose** for easy setup
-
 ---
 
 ### Setup & Run
@@ -40,6 +28,18 @@
    - URL: ://[http://localhost:8081](httplocalhost:8081)
    - Username: `admin`
    - Password: `admin123`
+---
+
+### Features
+- **User Authentication** (JWT-based)
+- **Device Registration & Management**
+- **Device Ownership** (per-user)
+- **Device Status Update via MQTT**
+- **REST API** for user and device operations
+- **MongoDB** for persistent storage
+- **MQTT Broker** (RabitMq) for device communication
+- **Mongo Express** for database management UI
+- **Docker Compose** for easy setup
 
 
 
