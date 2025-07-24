@@ -34,7 +34,7 @@
    - MQTT Broker(RabitMq) (on port 1883, WebSocket on 9001)
 
 3. **Access Mongo Express:**
-   - URL: ://[http://localhost:8081](httplocalhost:8081)
+   - URL: [http://localhost:8081](httplocalhost:8081)
    - Username: `admin`
    - Password: `admin123`
 ---

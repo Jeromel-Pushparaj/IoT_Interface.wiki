@@ -1,5 +1,4 @@
-
-# IoT Interface Platform - Folder StructureBelow is a clear overview of the main folders and files in this project:
+# Project Structure:
 
 ```txt
 IoT_Interface/ 
@@ -27,7 +26,7 @@ IoT_Interface/
 │   ├── init/ # Initialization scripts 
 |   └── ... # Other MongoDB files 
 │ 
-├── mqtt-broker/ # Mosquitto MQTT broker config and data 
+├── mqtt-broker/ # RabitMq MQTT broker config and data 
 |     ├── mosquitto.conf # MQTT broker configuration 
 │     └── ... # Other MQTT broker files 
 │ 

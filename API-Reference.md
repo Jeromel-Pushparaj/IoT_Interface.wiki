@@ -44,6 +44,12 @@ Authorization: Bearer <token>
     ```
 - **Response:**
     - `200 OK` with JWT token
+    ```json
+    {
+	    "token": "<YOUR JWT TOKEN>",
+	    "message": "Login successful"
+    }
+    ```
     - `401 Unauthorized` on failure
 
 #### Profile
@@ -64,15 +70,38 @@ Authorization: Bearer <token>
 - **Method:** `POST`
 - **Auth required:** Yes
 - **Body:**
+    > **<u>checkout the what are the properties and how can I you customize it<u>** [Here](Device-Properties)
     ```json
     {
-      "name": "Device Name",
-      "type": "sensor",
-      "meta": { "location": "Lab 1" }
+        "device_id": "<GiveUniqueID>",
+        "name": "<DeviceName>",
+	    "type": "standard", //standard | Custom
+	    "ui_type": "live_data",
+	    "properties": [
+            {
+                "name": "Power",
+                "dataType": "bool",
+                "uiType": "toggle",
+                "defaultValue": false
+            },
+            {
+                "name": "Data",
+                "dataType": "string",
+                "uiType": "live_data",
+                "minValue": 0,
+                "maxValue": 100,
+                "defaultValue": 50
+            }
+        ]
     }
     ```
 - **Response:**
     - `201 Created` with device info
+    ```json
+        {
+	        "message": "Device registered successfully"
+        }
+    ```
 
 #### List Devices
 
@@ -99,17 +128,16 @@ Authorization: Bearer <token>
 - **Body:**
     ```json
     {
-      "id": "device_id",
-      "status": "active",
-      "meta": { "battery": 90 }
+      "device_id": "device_id", //eg: device_11
+      "status": "offline" //offline or Online
     }
     ```
 - **Response:**
     - `200 OK` on success
 
-#### Show Device
+#### Show single Device
 
-- **URL:** `/api/device/show/{id}`
+- **URL:** `/api/device/show/{id}`  
 - **Method:** `GET`
 - **Auth required:** Yes
 - **Response:**
