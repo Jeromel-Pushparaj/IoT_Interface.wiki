@@ -23,7 +23,6 @@ See the main repo: [IoT Interface Repo](../)
 - [Project Structure](Project-Structure)
 - [Frontend -> IoT device Communication](Frontend-Device-Communication)
 - [API Reference](API-Reference)
-- [FAQ](FAQ)
-- [Contributing](Contributing)
+- [Contributing Guide](Contributing)
 
 ---
