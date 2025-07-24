@@ -1,59 +1,49 @@
-# 🚀 Getting Started
+## Getting Started
 
-Follow these steps to set up and run the IoT Interface locally.
+### Prerequisites
 
-## ✅ Prerequisites
-- Node.js (v18+)
-- PHP (v8.0+)
-- MongoDB
-- Mosquitto MQTT Broker
-- Python (for Raspberry Pi Pico firmware)
-- Git
+- [Docker](https://www.docker.com/get-started)
+- [Docker Compose](https://docs.docker.com/compose/)
 
-## 🛠 Installation
 
-### 1️⃣ Clone the repo
-```bash
-git clone https://github.com/your-username/iot-interface.git
-cd iot-interface
-```
+- **User Authentication** (JWT-based)
+- **Device Registration & Management**
+- **Device Ownership** (per-user)
+- **Device Status Update via MQTT**
+- **REST API** for user and device operations
+- **MongoDB** for persistent storage
+- **MQTT Broker** (RabitMq) for device communication
+- **Mongo Express** for database management UI
+- **Docker Compose** for easy setup
 
-2️⃣ Backend setup (PHP)
-Go to /backend
+---
 
-Configure your .env file:
+### Setup & Run
 
-```.env
-MONGO_URI=mongodb://localhost:27017
-MQTT_BROKER=192.168.1.12
-SECRET_KEY=your_secret_key
-```
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/Jeromel-Pushparaj/IoT_Interface.git
+   cd IoT_Interface
+   ```
 
-Start PHP server:
+2. **Start all services:**
+   ```sh
+   docker-compose up --build
+   ```
+   This will start:
+   - PHP backend (on [http://localhost:8080](http://localhost:8080))
+   - MongoDB (on port 27017)
+   - Mongo Express (on [http://localhost:8081](http://localhost:8081))
+   - MQTT Broker(RabitMq) (on port 1883, WebSocket on 9001)
 
-```bash
-php -S 0.0.0.0:8080 -t public
-```
+3. **Access Mongo Express:**
+   - URL: ://[http://localhost:8081](httplocalhost:8081)
+   - Username: `admin`
+   - Password: `admin123`
 
-3️⃣ Frontend setup (React)
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
 
-MQTT Broker
-Start Mosquitto:
-```bash
-mosquitto -v
-```
-Flash Pico W Firmware
-Use Thonny to flash pico/main.py.
 
-📡 Connecting Your First Device
-1. Scan QR to share WiFi
-2. Device registers to backend
-3. Control via dashboard
+
 
 
