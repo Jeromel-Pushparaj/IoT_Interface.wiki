@@ -7,7 +7,6 @@ The frontend of IoT_Interface enables users to interact with IoT devices via:
 - **REST API** (for device management, status, and properties)
 - **MQTT** (for real-time device control and data)
 - **Bluetooth Low Energy (BLE)** (for device provisioning via QR code)
-
 ---
 
 ## 1. REST API Communication
