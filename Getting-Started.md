@@ -13,7 +13,16 @@
    git clone https://github.com/Jeromel-Pushparaj/IoT_Interface.git
    cd IoT_Interface
    ```
+2. Setting up Environment Variables
 
+    1. Copy the `.env.example` to `.env`:
+    ```bash
+      cd mqtt-subscriber
+      cp .env.example .env
+      
+      cd ./../backend/config
+      cp auth.example.php auth.php
+    ```
 2. **Start all services:**
    ```sh
    docker-compose up --build
