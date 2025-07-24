@@ -1,5 +1,6 @@
 
 # IoT Interface Platform - Folder StructureBelow is a clear overview of the main folders and files in this project:
+```txt
 IoT_Interface/ 
 │ 
 ├── backend/ # PHP backend code and API 
@@ -32,3 +33,4 @@ IoT_Interface/
 ├── docker-compose.yml # Docker Compose orchestration file 
 ├── README.md # Project overview and setup instructions 
 └── .env # Environment variables (if used)
+```
