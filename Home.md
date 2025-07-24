@@ -3,18 +3,25 @@
 Welcome to the **IoT Interface Web App** Wiki!  
 This platform lets you manage and control IoT devices in real time, with live updates and a flexible API.
 
-##  Key Features
--  Real-time device control with MQTT/WebSockets
--  Device onboarding with QR and WiFi sharing
--  Secure API authentication (JWT-based)
--  Customizable device properties (Name, Power, Color, Schedule, etc.)
--  Dashboard for monitoring status and usage
+### Features
+- **User Authentication** (JWT-based)
+- **Device Registration & Management**
+- **Device Ownership** (per-user)
+- **Device Status Update via MQTT**
+- **REST API** for user and device operations
+- **MongoDB** for persistent storage
+- **MQTT Broker** (RabitMq) for device communication
+- **Mongo Express** for database management UI
+- **Docker Compose** for easy setup
+
 
 ##  Repository
 See the main repo: [IoT Interface Repo](../)
 
 ##  Documentation
 - [Getting Started](Getting-Started)
+- [Project Structure](Project-Structure)
+- [Frontend -> IoT device Communication](Frontend-Device-Communication)
 - [API Reference](API-Reference)
 - [FAQ](FAQ)
 - [Contributing](Contributing)

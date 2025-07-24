@@ -39,17 +39,6 @@
    - Password: `admin123`
 ---
 
-### Features
-- **User Authentication** (JWT-based)
-- **Device Registration & Management**
-- **Device Ownership** (per-user)
-- **Device Status Update via MQTT**
-- **REST API** for user and device operations
-- **MongoDB** for persistent storage
-- **MQTT Broker** (RabitMq) for device communication
-- **Mongo Express** for database management UI
-- **Docker Compose** for easy setup
-
 
 
 
