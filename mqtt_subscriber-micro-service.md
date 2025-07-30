@@ -41,6 +41,7 @@ mqtt-subscriber/
 
 ## Architecture Diagram
 
+<img width="1116" height="991" alt="image" src="https://github.com/user-attachments/assets/c8481958-1f12-449c-86ce-11c828bd4bf9" />
 
 
 ---
