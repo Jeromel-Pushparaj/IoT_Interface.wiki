@@ -25,9 +25,17 @@
     ```
 2. **Start all services:**
    ```sh
+   cd ./../../
    docker-compose up --build
    ```
+   **Start Fron-end:**
+   ```sh
+   cd frontend
+   npm i
+   npm run dev
+   ```
    This will start:
+   - React Frontend (on [http://localhost:5173](http://localhost:5173))
    - PHP backend (on [http://localhost:8080](http://localhost:8080))
    - MongoDB (on port 27017)
    - Mongo Express (on [http://localhost:8081](http://localhost:8081))
